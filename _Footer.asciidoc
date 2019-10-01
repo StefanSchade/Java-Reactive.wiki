@@ -4,8 +4,8 @@ Sources:
 
 * https://www.baeldung.com/java-9-reactive-streams[Java 9 Reactive Streams] (https://www.baeldung.com/[Baeldung])
 
-* https://www.sigs-datacom.de/uploads/tx_dmjournals/grammes_schaal_JS_05_15_vYon.pdf[Datenströme asynchron verarbeiten mit Reactive Streams] https://www.sigs-datacom.de/fachzeitschriften/javaspektrum.html[JavaSPEKTRUM] 5/2015
+* https://www.sigs-datacom.de/uploads/tx_dmjournals/grammes_schaal_JS_05_15_vYon.pdf[Datenströme asynchron verarbeiten mit Reactive Streams] (https://www.sigs-datacom.de/fachzeitschriften/javaspektrum.html[JavaSPEKTRUM] 5/2015)
 
 Antipatterns:
 
-* https://blog.softwaremill.com/how-not-to-use-reactive-streams-in-java-9-7a39ea9c2cb3?gi=adf2d1ad1716[How (not) to use Reactive Streams in Java 9+] https://blog.softwaremill.com/@rucek[Jacek Kunicki]
+* https://blog.softwaremill.com/how-not-to-use-reactive-streams-in-java-9-7a39ea9c2cb3?gi=adf2d1ad1716[How (not) to use Reactive Streams in Java 9+] (https://blog.softwaremill.com/@rucek[Jacek Kunicki])
