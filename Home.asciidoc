@@ -10,5 +10,7 @@ https://github.com/reactive-streams/reactive-streams-jvm/blob/master/README.md
 
 
 
+Reactive Streams in Java: Concurrency with RxJava, Reactor, and Akka Streams (Englisch) Taschenbuch – 30. November 2018
 
+angular???
 
