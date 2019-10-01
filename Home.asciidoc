@@ -5,6 +5,10 @@ Welcome to the Java-Reactive wiki!
 * Akka https://www.baeldung.com/akka-actors-java
 * https://www.reactive-streams.org/
 
+https://github.com/reactive-streams/reactive-streams-jvm/blob/master/README.md
+
+
+
 
 
 
