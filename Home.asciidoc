@@ -1,1 +1,12 @@
 Welcome to the Java-Reactive wiki!
+
+* Spring Webflux
+* Java RX
+* Akka https://www.baeldung.com/akka-actors-java
+* https://www.reactive-streams.org/
+
+antipatterns
+
+https://blog.softwaremill.com/how-not-to-use-reactive-streams-in-java-9-7a39ea9c2cb3?gi=adf2d1ad1716
+
+
