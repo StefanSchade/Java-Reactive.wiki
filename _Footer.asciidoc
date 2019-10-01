@@ -1,0 +1,12 @@
+
+
+
+url[txt]
+
+* https://dzone.com/articles/what-are-reactive-streams-in-java[What Are Reactive Streams in Java?]  (https://dzone.com/users/2520536/john-1.html[John Thompson] for https://dzone.com/[Dzone])
+
+* https://www.baeldung.com/java-9-reactive-streams[Java 9 Reactive Streams] (https://www.baeldung.com/[Baeldung])
+
+antipatterns
+
+https://blog.softwaremill.com/how-not-to-use-reactive-streams-in-java-9-7a39ea9c2cb3?gi=adf2d1ad1716
