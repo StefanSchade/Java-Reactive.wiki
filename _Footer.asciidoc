@@ -6,4 +6,4 @@ Sources:
 
 Antipatterns:
 
-* https://blog.softwaremill.com/how-not-to-use-reactive-streams-in-java-9-7a39ea9c2cb3?gi=adf2d1ad1716[How (not) to use Reactive Streams in Java 9+]
+* https://blog.softwaremill.com/how-not-to-use-reactive-streams-in-java-9-7a39ea9c2cb3?gi=adf2d1ad1716[How (not) to use Reactive Streams in Java 9+] https://blog.softwaremill.com/@rucek[Jacek Kunicki]
